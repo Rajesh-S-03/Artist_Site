@@ -1,0 +1,1280 @@
+/* =========================================
+   G-ART ACADEMY
+   ABOUT US — A1 HERO SECTION
+
+   Theme: Luxury Editorial Studio
+   Background: Premium Oil Paper
+========================================= */
+
+.a1-hero {
+  --a1-paper: #f6efe2;
+  --a1-ivory: #fffaf0;
+  --a1-teal: #064b50;
+  --a1-teal-dark: #03383d;
+  --a1-terracotta: #a23e25;
+  --a1-ochre: #d8a444;
+  --a1-charcoal: #182322;
+  --a1-muted: #60716b;
+
+  --a1-border: rgba(6, 75, 80, 0.14);
+
+  --a1-heading-font:
+    "Cormorant Garamond",
+    Georgia,
+    serif;
+
+  --a1-body-font:
+    "Manrope",
+    Arial,
+    sans-serif;
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  min-width: 0;
+
+  background-color: var(--a1-paper);
+
+  background-image:
+    url("../../assets/oil-paper.webp");
+
+  background-repeat: repeat;
+  background-position: center;
+  background-size: 640px 640px;
+
+  color: var(--a1-teal);
+  font-family: var(--a1-body-font);
+
+  overflow: clip;
+}
+
+/* =========================================
+   LOCAL RESET
+========================================= */
+
+.a1-hero *,
+.a1-hero *::before,
+.a1-hero *::after {
+  box-sizing: border-box;
+}
+
+.a1-hero h1,
+.a1-hero p,
+.a1-hero figure {
+  margin: 0;
+}
+
+.a1-hero a {
+  text-decoration: none;
+}
+
+.a1-hero img {
+  display: block;
+}
+
+.a1-hero svg {
+  flex-shrink: 0;
+}
+
+.a1-hero a:focus-visible {
+  outline: 2px solid var(--a1-terracotta);
+  outline-offset: 6px;
+}
+
+/* =========================================
+   PREMIUM BACKGROUND LIGHTING
+========================================= */
+
+.a1-background-glow {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -1;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 25%,
+      rgba(255, 253, 246, 0.34),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 85% 60%,
+      rgba(216, 164, 68, 0.07),
+      transparent 48%
+    );
+
+  pointer-events: none;
+}
+
+/* =========================================
+   MAIN HERO CONTAINER
+========================================= */
+
+.a1-container {
+  position: relative;
+
+  width: min(calc(100% - 120px), 1600px);
+
+  margin-inline: auto;
+
+  padding-top: clamp(65px, 6vw, 115px);
+  padding-bottom: clamp(65px, 6vw, 115px);
+}
+
+.a1-hero-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.98fr)
+    minmax(0, 1.02fr);
+
+  align-items: center;
+
+  gap: clamp(32px, 4vw, 75px);
+
+  min-height: clamp(490px, 42vw, 680px);
+}
+
+/* =========================================
+   LEFT SIDE — HERO CONTENT
+========================================= */
+
+.a1-hero-content {
+  position: relative;
+
+  z-index: 2;
+
+  min-width: 0;
+}
+
+/* Editorial eyebrow */
+
+.a1-eyebrow {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 26px;
+
+  color: var(--a1-terracotta);
+
+  font-size: 12px;
+  font-weight: 800;
+
+  line-height: 1.6;
+  letter-spacing: 2.8px;
+
+  text-transform: uppercase;
+}
+
+.a1-eyebrow-line {
+  display: inline-block;
+
+  width: 32px;
+  height: 1.5px;
+
+  flex-shrink: 0;
+
+  background-color: var(--a1-terracotta);
+}
+
+/* =========================================
+   HERO TYPOGRAPHY
+========================================= */
+
+.a1-hero .a1-heading {
+  position: relative;
+
+  font-family: var(--a1-heading-font);
+
+  font-size: clamp(58px, 5.6vw, 108px);
+
+  font-weight: 600;
+
+  line-height: 0.97;
+
+  letter-spacing: -0.042em;
+
+  color: var(--a1-teal);
+}
+
+/* Individual heading masks */
+
+.a1-heading-mask {
+  display: block;
+
+  overflow: hidden;
+
+  padding-bottom: 0.17em;
+  margin-bottom: -0.12em;
+}
+
+.a1-heading-line {
+  display: block;
+
+  animation:
+    a1-heading-reveal
+    1s
+    cubic-bezier(0.22, 1, 0.36, 1)
+    both;
+}
+
+.a1-line-1 {
+  animation-delay: 0.1s;
+}
+
+.a1-line-2 {
+  animation-delay: 0.23s;
+}
+
+.a1-line-3 {
+  animation-delay: 0.36s;
+}
+
+.a1-heading em {
+  display: block;
+
+  padding-top: 0.045em;
+
+  color: var(--a1-terracotta);
+
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* =========================================
+   HERO DESCRIPTION
+========================================= */
+
+.a1-hero .a1-description {
+  max-width: 530px;
+
+  margin-top: 35px;
+
+  color: #365b5d;
+
+  font-size: clamp(15px, 1.15vw, 19px);
+
+  font-weight: 400;
+
+  line-height: 1.9;
+
+  letter-spacing: -0.01em;
+}
+
+/* =========================================
+   PRIMARY CTA
+========================================= */
+
+.a1-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.a1-hero .a1-primary-button {
+  position: relative;
+  isolation: isolate;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 34px;
+
+  min-height: 58px;
+
+  padding: 17px 25px;
+
+  border: 1px solid var(--a1-teal);
+  border-radius: 0;
+
+  background: var(--a1-teal);
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 0.1px;
+
+  overflow: hidden;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.a1-primary-button::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  background-color: var(--a1-terracotta);
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition:
+    transform 0.4s
+    cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.a1-primary-button svg {
+  transition: transform 0.3s ease;
+}
+
+@media (hover: hover) {
+  .a1-hero .a1-primary-button:hover {
+    border-color: var(--a1-terracotta);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+      0 10px 22px rgba(6, 75, 80, 0.12);
+  }
+
+  .a1-primary-button:hover::before {
+    transform: scaleX(1);
+  }
+
+  .a1-primary-button:hover svg {
+    transform: translateY(3px);
+  }
+}
+
+/* =========================================
+   ACADEMY PHILOSOPHY
+========================================= */
+
+.a1-philosophy {
+  display: flex;
+
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 16px;
+
+  margin-top: 32px;
+}
+
+.a1-philosophy-line {
+  display: block;
+
+  width: 78px;
+  height: 2px;
+
+  background-color: var(--a1-ochre);
+}
+
+.a1-hero .a1-philosophy p {
+  color: var(--a1-muted);
+
+  font-size: 12px;
+  font-weight: 500;
+
+  line-height: 1.7;
+}
+
+/* =========================================
+   RIGHT SIDE — 3D VISUAL CONTAINER
+========================================= */
+
+.a1-visual {
+  --a1-rotate-x: 0deg;
+  --a1-rotate-y: 0deg;
+  --a1-move-x: 0px;
+  --a1-move-y: 0px;
+
+  position: relative;
+
+  min-width: 0;
+
+  padding-top: 34px;
+  padding-right: 32px;
+  padding-bottom: 40px;
+
+  perspective: 1500px;
+
+  perspective-origin: 50% 50%;
+}
+
+/* Editorial photograph label */
+
+.a1-visual-label {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  color: #92765d;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 2.3px;
+
+  text-transform: uppercase;
+
+  animation:
+    a1-fade-up 0.9s 0.35s both;
+}
+
+/* =========================================
+   INTERACTIVE 3D SCENE
+========================================= */
+
+.a1-scene {
+  position: relative;
+
+  width: 100%;
+
+  transform-style: preserve-3d;
+
+  transform:
+    rotateX(var(--a1-rotate-x))
+    rotateY(var(--a1-rotate-y));
+
+  transition:
+    transform 0.45s
+    cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================================
+   MAIN STUDIO PHOTOGRAPH
+========================================= */
+
+.a1-hero .a1-main-frame {
+  position: relative;
+
+  width: 100%;
+
+  aspect-ratio: 1.22 / 1;
+
+  min-width: 0;
+
+  background-color: #743c30;
+
+  box-shadow:
+    0 30px 60px rgba(50, 31, 19, 0.17),
+    0 5px 14px rgba(50, 31, 19, 0.08);
+
+  transform:
+    rotate(-0.8deg)
+    translateZ(0);
+
+  transform-origin: center;
+}
+
+/* Cinematic photo reveal */
+
+.a1-photo-reveal {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  animation:
+    a1-image-reveal
+    1.25s
+    cubic-bezier(0.22, 1, 0.36, 1)
+    0.15s
+    both;
+}
+
+.a1-studio-image {
+  width: 100%;
+  height: 100%;
+
+  max-width: none;
+
+  object-fit: cover;
+
+  object-position: 48% center;
+
+  user-select: none;
+
+  animation:
+    a1-image-zoom
+    1.8s
+    cubic-bezier(0.22, 1, 0.36, 1)
+    both;
+}
+
+/* Subtle gradient only for caption legibility */
+
+.a1-photo-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(15, 13, 12, 0.48),
+      transparent 28%
+    );
+
+  pointer-events: none;
+}
+
+/* Image caption */
+
+.a1-image-caption {
+  position: absolute;
+
+  left: 19px;
+  bottom: 17px;
+
+  z-index: 2;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 2.2px;
+
+  line-height: 1.5;
+
+  text-transform: uppercase;
+
+  animation:
+    a1-fade-up 0.8s 0.65s both;
+}
+
+/* =========================================
+   FLOATING ARTWORK — 3D DEPTH
+========================================= */
+
+.a1-floating-layer {
+  position: absolute;
+
+  z-index: 3;
+
+  right: -35px;
+  bottom: -30px;
+
+  width: clamp(105px, 11vw, 190px);
+
+  transform:
+    translate3d(
+      var(--a1-move-x),
+      var(--a1-move-y),
+      65px
+    );
+
+  transition:
+    transform 0.5s
+    cubic-bezier(0.22, 1, 0.36, 1);
+
+  transform-style: preserve-3d;
+}
+
+.a1-hero .a1-floating-frame {
+  position: relative;
+
+  width: 100%;
+
+  padding: clamp(7px, 0.75vw, 12px);
+
+  background-color: #fff9ed;
+
+  border: 1px solid #d5c7b2;
+
+  box-shadow:
+    0 18px 32px rgba(47, 32, 21, 0.23),
+    0 3px 8px rgba(47, 32, 21, 0.12),
+    inset 0 0 3px rgba(108, 76, 38, 0.12);
+
+  transform: rotate(6deg);
+
+  animation:
+    a1-frame-entrance
+    1.15s
+    cubic-bezier(0.22, 1, 0.36, 1)
+    0.5s
+    both;
+}
+
+.a1-floating-image {
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+
+  user-select: none;
+}
+
+/* Realistic depth shadow */
+
+.a1-scene-shadow {
+  position: absolute;
+
+  z-index: -1;
+
+  left: 8%;
+  right: 0;
+  bottom: 0;
+
+  height: 100px;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(70, 44, 22, 0.18),
+      transparent 70%
+    );
+
+  filter: blur(22px);
+
+  pointer-events: none;
+}
+
+/* =========================================
+   BOTTOM EDITORIAL STRIP
+========================================= */
+
+.a1-bottom-strip {
+  position: relative;
+
+  border-top: 1px solid var(--a1-border);
+  border-bottom: 1px solid var(--a1-border);
+
+  background-color: rgba(255, 253, 246, 0.16);
+}
+
+.a1-strip-container {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    auto
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 25px;
+
+  width: min(calc(100% - 120px), 1600px);
+
+  min-height: 82px;
+
+  margin-inline: auto;
+
+  padding: 18px 0;
+}
+
+.a1-strip-location {
+  color: #426466;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  line-height: 1.7;
+
+  text-transform: uppercase;
+}
+
+.a1-hero .a1-strip-tagline {
+  color: var(--a1-teal);
+
+  font-family: var(--a1-heading-font);
+
+  font-size: clamp(23px, 2vw, 31px);
+
+  font-weight: 600;
+
+  line-height: 1.2;
+
+  text-align: center;
+}
+
+.a1-hero .a1-strip-scroll {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 13px;
+
+  color: #426466;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+
+  line-height: 1.7;
+
+  text-transform: uppercase;
+
+  transition: color 0.3s ease;
+}
+
+.a1-strip-scroll:hover {
+  color: var(--a1-terracotta);
+}
+
+/* =========================================
+   ENTRANCE ANIMATIONS
+========================================= */
+
+.a1-reveal {
+  animation:
+    a1-fade-up
+    0.9s
+    cubic-bezier(0.22, 1, 0.36, 1)
+    both;
+}
+
+.a1-delay-1 {
+  animation-delay: 0s;
+}
+
+.a1-delay-2 {
+  animation-delay: 0.55s;
+}
+
+.a1-delay-3 {
+  animation-delay: 0.7s;
+}
+
+.a1-delay-4 {
+  animation-delay: 0.85s;
+}
+
+/* Text reveal */
+
+@keyframes a1-heading-reveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(105%);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* Standard reveal */
+
+@keyframes a1-fade-up {
+  from {
+    opacity: 0;
+
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* Cinematic image masking */
+
+@keyframes a1-image-reveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+
+    opacity: 0;
+  }
+
+  to {
+    clip-path: inset(0 0 0 0);
+
+    opacity: 1;
+  }
+}
+
+/* Subtle cinematic image movement */
+
+@keyframes a1-image-zoom {
+  from {
+    transform: scale(1.1);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Floating artwork entrance */
+
+@keyframes a1-frame-entrance {
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(35px)
+      rotate(12deg)
+      scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      rotate(6deg)
+      scale(1);
+  }
+}
+
+/* =========================================
+   ULTRAWIDE / 4K DISPLAYS
+========================================= */
+
+@media (min-width: 1920px) {
+  .a1-container {
+    padding-top: 115px;
+    padding-bottom: 125px;
+  }
+
+  .a1-hero-grid {
+    gap: 85px;
+
+    min-height: 680px;
+  }
+
+  .a1-hero .a1-heading {
+    font-size: 108px;
+  }
+
+  .a1-hero .a1-description {
+    max-width: 590px;
+
+    font-size: 19px;
+  }
+
+  .a1-floating-layer {
+    width: 190px;
+
+    right: -42px;
+    bottom: -35px;
+  }
+}
+
+/* =========================================
+   LAPTOP / DESKTOP
+========================================= */
+
+@media (max-width: 1440px) {
+  .a1-container {
+    width: calc(100% - 100px);
+
+    padding-top: 70px;
+    padding-bottom: 80px;
+  }
+
+  .a1-hero-grid {
+    min-height: 470px;
+
+    gap: 42px;
+  }
+
+  .a1-hero .a1-heading {
+    font-size: clamp(58px, 5.6vw, 84px);
+  }
+
+  .a1-visual {
+    padding-right: 27px;
+  }
+
+  .a1-strip-container {
+    width: calc(100% - 100px);
+  }
+}
+
+/* =========================================
+   SMALL LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .a1-container {
+    width: calc(100% - 80px);
+
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+
+  .a1-hero-grid {
+    min-height: 430px;
+
+    gap: 30px;
+  }
+
+  .a1-hero .a1-heading {
+    font-size: clamp(52px, 5.8vw, 74px);
+  }
+
+  .a1-eyebrow {
+    font-size: 11px;
+
+    letter-spacing: 2px;
+  }
+
+  .a1-hero .a1-description {
+    margin-top: 26px;
+
+    font-size: 15px;
+  }
+
+  .a1-visual {
+    padding-right: 20px;
+  }
+
+  .a1-floating-layer {
+    right: -24px;
+    bottom: -22px;
+
+    width: clamp(105px, 12vw, 155px);
+  }
+
+  .a1-strip-container {
+    width: calc(100% - 80px);
+  }
+}
+
+/* =========================================
+   TABLET — PORTRAIT & LANDSCAPE
+========================================= */
+
+@media (max-width: 960px) {
+  .a1-container {
+    width: calc(100% - 64px);
+
+    padding-top: 55px;
+    padding-bottom: 65px;
+  }
+
+  .a1-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    min-height: auto;
+
+    gap: 45px;
+  }
+
+  .a1-hero-content {
+    max-width: 760px;
+  }
+
+  .a1-hero .a1-heading {
+    font-size: clamp(65px, 9vw, 92px);
+  }
+
+  .a1-hero .a1-description {
+    max-width: 620px;
+
+    font-size: 16px;
+
+    margin-top: 28px;
+  }
+
+  .a1-visual {
+    width: 100%;
+    max-width: 750px;
+
+    margin-inline: auto;
+
+    padding-right: 26px;
+    padding-bottom: 30px;
+  }
+
+  .a1-hero .a1-main-frame {
+    aspect-ratio: 1.45 / 1;
+  }
+
+  .a1-floating-layer {
+    right: -25px;
+    bottom: -25px;
+
+    width: clamp(115px, 19vw, 175px);
+  }
+
+  .a1-strip-container {
+    width: calc(100% - 64px);
+
+    gap: 18px;
+  }
+
+  .a1-strip-location,
+  .a1-hero .a1-strip-scroll {
+    font-size: 9px;
+
+    letter-spacing: 1.2px;
+  }
+}
+
+/* =========================================
+   MOBILE DEVICES
+========================================= */
+
+@media (max-width: 640px) {
+  .a1-hero {
+    background-size: 480px 480px;
+  }
+
+  .a1-container {
+    width: calc(100% - 40px);
+
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .a1-hero-grid {
+    gap: 34px;
+  }
+
+  .a1-eyebrow {
+    gap: 10px;
+
+    margin-bottom: 22px;
+
+    font-size: 10px;
+
+    letter-spacing: 1.8px;
+  }
+
+  .a1-eyebrow-line {
+    width: 25px;
+  }
+
+  .a1-hero .a1-heading {
+    font-size: clamp(46px, 11vw, 68px);
+
+    line-height: 1;
+
+    letter-spacing: -0.035em;
+  }
+
+  .a1-hero .a1-description {
+    margin-top: 24px;
+
+    font-size: 14px;
+
+    line-height: 1.85;
+  }
+
+  .a1-actions {
+    margin-top: 25px;
+  }
+
+  .a1-hero .a1-primary-button {
+    min-height: 54px;
+
+    padding: 15px 20px;
+
+    font-size: 12px;
+
+    gap: 30px;
+  }
+
+  .a1-philosophy {
+    gap: 12px;
+
+    margin-top: 25px;
+  }
+
+  .a1-philosophy-line {
+    width: 60px;
+  }
+
+  .a1-hero .a1-philosophy p {
+    font-size: 11px;
+  }
+
+  /* Mobile image layout */
+
+  .a1-visual {
+    padding-top: 24px;
+    padding-right: 15px;
+    padding-bottom: 26px;
+  }
+
+  .a1-visual-label {
+    gap: 8px;
+
+    font-size: 8px;
+
+    letter-spacing: 1.7px;
+  }
+
+  .a1-hero .a1-main-frame {
+    aspect-ratio: 1.15 / 1;
+
+    box-shadow:
+      0 18px 32px rgba(50, 31, 19, 0.15);
+  }
+
+  .a1-studio-image {
+    object-position: 45% center;
+  }
+
+  .a1-image-caption {
+    left: 10px;
+    bottom: 12px;
+
+    max-width: 65%;
+
+    font-size: 7px;
+
+    letter-spacing: 1.1px;
+  }
+
+  .a1-floating-layer {
+    right: -15px;
+    bottom: -19px;
+
+    width: clamp(84px, 28vw, 145px);
+
+    transform: translateZ(0);
+  }
+
+  .a1-hero .a1-floating-frame {
+    padding: 6px;
+
+    box-shadow:
+      0 10px 22px rgba(47, 32, 21, 0.2);
+  }
+
+  /* Bottom strip on mobile */
+
+  .a1-strip-container {
+    grid-template-columns:
+      minmax(0, 1fr)
+      auto;
+
+    width: calc(100% - 40px);
+
+    min-height: auto;
+
+    gap: 14px;
+
+    padding: 20px 0;
+  }
+
+  .a1-hero .a1-strip-tagline {
+    grid-column: 1 / -1;
+    grid-row: 1;
+
+    font-size: 28px;
+
+    text-align: left;
+  }
+
+  .a1-strip-location {
+    font-size: 8px;
+
+    letter-spacing: 1px;
+  }
+
+  .a1-hero .a1-strip-scroll {
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+    gap: 8px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE — 320px+
+========================================= */
+
+@media (max-width: 375px) {
+  .a1-container {
+    width: calc(100% - 32px);
+
+    padding-top: 35px;
+    padding-bottom: 38px;
+  }
+
+  .a1-hero .a1-heading {
+    font-size: clamp(40px, 11.5vw, 46px);
+  }
+
+  .a1-eyebrow {
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .a1-hero .a1-description {
+    font-size: 13px;
+  }
+
+  .a1-visual {
+    padding-right: 12px;
+  }
+
+  .a1-floating-layer {
+    width: 85px;
+
+    right: -12px;
+  }
+
+  .a1-strip-container {
+    width: calc(100% - 32px);
+  }
+}
+
+/* =========================================
+   TOUCH DEVICE OPTIMISATION
+========================================= */
+
+@media (hover: none), (pointer: coarse) {
+  .a1-scene {
+    transform: none !important;
+  }
+
+  .a1-floating-layer {
+    transform: none !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .a1-hero *,
+  .a1-hero *::before,
+  .a1-hero *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .a1-scene,
+  .a1-floating-layer {
+    transform: none !important;
+  }
+}

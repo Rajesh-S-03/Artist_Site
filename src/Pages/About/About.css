@@ -1,0 +1,43 @@
+/* =========================================
+   G-ART ACADEMY — ABOUT US
+   COMMON PAGE STYLING
+========================================= */
+
+.about-page {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+
+  background-color: #f6efe2;
+
+  background-image:
+    url("../../assets/oil-paper.webp");
+
+  background-repeat: repeat;
+  background-size: 640px 640px;
+
+  color: #064b50;
+
+  overflow: clip;
+}
+
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+  box-sizing: border-box;
+}
+
+#about-story {
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 640px) {
+  .about-page {
+    background-size: 480px 480px;
+  }
+
+  #about-story {
+    scroll-margin-top: 80px;
+  }
+}

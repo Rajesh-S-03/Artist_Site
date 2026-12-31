@@ -1,0 +1,19 @@
+.ga-header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--color-border)}.ga-nav-inner{max-width:1440px;margin:auto;padding:12px clamp(18px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative}.ga-brand{flex:none}.ga-brand img{width:58px;height:58px;object-fit:contain}.ga-nav{display:flex;align-items:center;gap:clamp(16px,2.5vw,40px)}.ga-link{font-size:13px;font-weight:600;white-space:nowrap;position:relative;padding:12px 0;color:#62635f}.ga-link:hover,.ga-active{color:#101110}.ga-active:not(.ga-contact)::after{content:'';position:absolute;bottom:4px;left:0;right:0;height:1px;background:#101110}.ga-contact{display:flex;align-items:center;gap:12px;background:#101110;color:white;padding:12px 20px}.ga-contact:hover,.ga-contact.ga-active{background:#343632;color:white}.ga-toggle{display:none;background:none;border:0;color:#101110;align-items:center;gap:10px;padding:10px;font-size:13px;font-weight:700}@media(max-width:900px){.ga-toggle{display:flex}.ga-nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:16px 24px 28px;max-height:calc(100dvh - 83px);overflow:auto;border-bottom:1px solid var(--color-border);box-shadow:0 12px 24px #0000000a}.ga-nav.ga-open{display:flex;flex-direction:column;align-items:stretch;gap:0}.ga-link{padding:15px 0;border-bottom:1px solid var(--color-cashmere);font-size:15px}.ga-active:not(.ga-contact)::after{display:none}.ga-active:not(.ga-contact){font-weight:700}.ga-contact{margin-top:16px;padding:14px 18px;justify-content:space-between}.ga-brand img{width:48px;height:48px}}
+/* OPTIONAL: append to the bottom of your existing src/index.css.
+   Targets the previously supplied .ga-header and .site-footer components. */
+.ga-header { background: #fbf2e6; border-bottom-color: #d8cbb9; }
+.ga-header .ga-nav { color: #064b50; }
+.ga-header .ga-link, .ga-header .ga-toggle { color: #064b50; }
+.ga-header .ga-link:hover, .ga-header .ga-active { color: #a23e25; }
+.ga-header .ga-active:not(.ga-contact)::after { background: #a23e25; }
+.ga-header .ga-contact, .ga-header .ga-contact.ga-active { background: #a23e25; color: #fff8ed; }
+.ga-header .ga-contact:hover { background: #84311d; color: #fff8ed; }
+.ga-header .ga-brand img { mix-blend-mode: multiply; }
+.site-footer { background: #064b50; color: #fff8ed; }
+.site-footer .footer-column-title, .site-footer .footer-eyebrow { color: #f1bc54; }
+.site-footer .footer-column a { overflow-wrap: anywhere; }
+.site-footer .footer-column { min-width: 0; }
+@media (max-width: 900px) {
+  .ga-header .ga-nav { background: #fbf2e6; }
+  .ga-header .ga-link { border-bottom-color: #ded3c3; }
+}
