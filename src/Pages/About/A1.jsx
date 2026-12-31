@@ -6,6 +6,11 @@ import artworkImage from "../../assets/about-artwork.webp";
 
 import "./A1.css";
 
+/* =========================================
+   G-ART ACADEMY
+   A1 — LUXURY EDITORIAL HERO SECTION
+========================================= */
+
 const A1 = () => {
   const visualRef = useRef(null);
 
@@ -28,11 +33,23 @@ const A1 = () => {
 
     const rect = visual.getBoundingClientRect();
 
-    const x =
-      (event.clientX - rect.left) / rect.width - 0.5;
+    if (!rect.width || !rect.height) return;
 
-    const y =
-      (event.clientY - rect.top) / rect.height - 0.5;
+    const x = Math.max(
+      -0.5,
+      Math.min(
+        0.5,
+        (event.clientX - rect.left) / rect.width - 0.5
+      )
+    );
+
+    const y = Math.max(
+      -0.5,
+      Math.min(
+        0.5,
+        (event.clientY - rect.top) / rect.height - 0.5
+      )
+    );
 
     visual.style.setProperty(
       "--a1-rotate-x",
@@ -55,7 +72,9 @@ const A1 = () => {
     );
   };
 
-  /* Reset perspective */
+  /* =====================================
+     RESET 3D PERSPECTIVE
+  ===================================== */
 
   const handlePointerLeave = () => {
     const visual = visualRef.current;
@@ -97,7 +116,7 @@ const A1 = () => {
     >
 
       {/* =====================================
-          BACKGROUND DECORATIONS
+          PREMIUM BACKGROUND LIGHTING
       ===================================== */}
 
       <div
@@ -106,7 +125,7 @@ const A1 = () => {
       />
 
       {/* =====================================
-          MAIN HERO SECTION
+          MAIN HERO CONTAINER
       ===================================== */}
 
       <div className="a1-container">
@@ -119,15 +138,22 @@ const A1 = () => {
 
           <div className="a1-hero-content">
 
+            {/* Editorial eyebrow */}
+
             <div className="a1-eyebrow a1-reveal a1-delay-1">
 
-              <span className="a1-eyebrow-line" />
+              <span
+                className="a1-eyebrow-line"
+                aria-hidden="true"
+              />
 
               <span>About G-Art Academy</span>
 
             </div>
 
-            {/* Main heading */}
+            {/* =====================================
+                IMPROVED HERO HEADING
+            ===================================== */}
 
             <h1
               className="a1-heading"
@@ -137,7 +163,7 @@ const A1 = () => {
               <span className="a1-heading-mask">
 
                 <span className="a1-heading-line a1-line-1">
-                  Where creativity
+                  Learn the art.
                 </span>
 
               </span>
@@ -145,7 +171,7 @@ const A1 = () => {
               <span className="a1-heading-mask">
 
                 <span className="a1-heading-line a1-line-2">
-                  finds its
+                  Create with
                 </span>
 
               </span>
@@ -153,24 +179,29 @@ const A1 = () => {
               <span className="a1-heading-mask">
 
                 <em className="a1-heading-line a1-line-3">
-                  expression.
+                  confidence.
                 </em>
 
               </span>
 
             </h1>
 
-            {/* Description */}
+            {/* =====================================
+                ACADEMY DESCRIPTION
+            ===================================== */}
 
             <p className="a1-description a1-reveal a1-delay-2">
 
-              A space to discover the joy of art, develop
-              creative skills and find your own expression
-              through guided learning.
+              At G-Art Academy, imagination meets artistic
+              guidance. Discover your creative potential,
+              develop essential artistic skills and express
+              yourself through the joy of learning art.
 
             </p>
 
-            {/* CTA */}
+            {/* =====================================
+                PRIMARY CALL TO ACTION
+            ===================================== */}
 
             <div className="a1-actions a1-reveal a1-delay-3">
 
@@ -183,7 +214,7 @@ const A1 = () => {
                 <span>Discover Our Story</span>
 
                 <ArrowDown
-                  size={19}
+                  size={18}
                   strokeWidth={1.7}
                   aria-hidden="true"
                 />
@@ -192,7 +223,9 @@ const A1 = () => {
 
             </div>
 
-            {/* Academy philosophy */}
+            {/* =====================================
+                ACADEMY PHILOSOPHY
+            ===================================== */}
 
             <div className="a1-philosophy a1-reveal a1-delay-4">
 
@@ -208,7 +241,7 @@ const A1 = () => {
           </div>
 
           {/* =====================================
-              RIGHT SIDE — 3D ARTWORK EXPERIENCE
+              RIGHT SIDE — IMMERSIVE ARTWORK
           ===================================== */}
 
           <div
@@ -219,7 +252,7 @@ const A1 = () => {
             onPointerCancel={handlePointerLeave}
           >
 
-            {/* Editorial image number */}
+            {/* Editorial visual label */}
 
             <div className="a1-visual-label">
 
@@ -229,11 +262,13 @@ const A1 = () => {
 
             </div>
 
-            {/* Main 3D scene */}
+            {/* =====================================
+                INTERACTIVE 3D SCENE
+            ===================================== */}
 
             <div className="a1-scene">
 
-              {/* Main studio photograph */}
+              {/* Main academy studio photograph */}
 
               <figure className="a1-main-frame">
 
@@ -248,6 +283,8 @@ const A1 = () => {
                     decoding="async"
                     draggable={false}
                   />
+
+                  {/* Cinematic caption overlay */}
 
                   <div
                     className="a1-photo-overlay"
@@ -264,7 +301,9 @@ const A1 = () => {
 
               </figure>
 
-              {/* Floating original artwork */}
+              {/* =====================================
+                  FLOATING ORIGINAL ARTWORK
+              ===================================== */}
 
               <div className="a1-floating-layer">
 
@@ -285,7 +324,7 @@ const A1 = () => {
 
             </div>
 
-            {/* Decorative shadow */}
+            {/* Realistic scene depth shadow */}
 
             <div
               className="a1-scene-shadow"
@@ -306,17 +345,23 @@ const A1 = () => {
 
         <div className="a1-strip-container">
 
+          {/* Academy location */}
+
           <span className="a1-strip-location">
 
             G-Art Academy · Chennai
 
           </span>
 
+          {/* Academy creative philosophy */}
+
           <p className="a1-strip-tagline">
 
             Learn. Explore. Create.
 
           </p>
+
+          {/* Scroll to next section */}
 
           <a
             href="#about-story"
